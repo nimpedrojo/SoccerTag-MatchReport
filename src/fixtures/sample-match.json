@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "matchId": "sample-001",
+    "createdAt": "2026-03-01T10:00:00Z",
+    "teams": { "home": "Own FC", "away": "Rivals" },
+    "configVersion": 1
+  },
+  "lineup": { "ownTeam": { "starting": ["1","2","3","4","5","6","7","8","9","10","11"], "bench": ["12","13","14","15"] } },
+  "matchConfig": { "periodDurationsSec": { "firstHalf": 600, "secondHalf": 600 } },
+  "events": [
+    { "period": "1T", "tMatchMs": 60000, "selections": { "evento": ["Gol"], "equipo": ["Equipo propio"], "jugador": ["9"] } },
+    { "period": "1T", "tMatchMs": 300000, "selections": { "evento": ["Cambio"], "equipo": ["Equipo propio"], "cambio_out": ["8"], "cambio_in": ["12"] } },
+    { "period": "2T", "tMatchMs": 120000, "selections": { "evento": ["Gol"], "equipo": ["Equipo rival"], "jugador": ["10"] } }
+  ]
+}

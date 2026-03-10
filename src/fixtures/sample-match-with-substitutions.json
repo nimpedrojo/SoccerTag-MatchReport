@@ -1,0 +1,10 @@
+{
+  "meta": { "matchId": "sample-002", "teams": { "home": "Own FC", "away": "Rivals" }, "configVersion": 1 },
+  "lineup": { "ownTeam": { "starting": ["1","2","3","4","5","6","7","8","9","10","11"], "bench": ["12","13","14","15"] } },
+  "matchConfig": { "periodDurationsSec": { "firstHalf": 600, "secondHalf": 600 } },
+  "events": [
+    { "period": "1T", "tMatchMs": 120000, "selections": { "evento": ["Cambio"], "equipo": ["Equipo propio"], "cambio_out": ["7"], "cambio_in": ["12"] } },
+    { "period": "1T", "tMatchMs": 240000, "selections": { "evento": ["Gol"], "equipo": ["Equipo propio"], "jugador": ["9"] } },
+    { "period": "2T", "tMatchMs": 180000, "selections": { "evento": ["Cambio"], "equipo": ["Equipo propio"], "cambio_out": ["9"], "cambio_in": ["13"] } }
+  ]
+}

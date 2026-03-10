@@ -1,0 +1,6 @@
+{
+  "meta": { "matchId": "invalid-003" },
+  "lineup": { "ownTeam": { "starting": ["1","2","3","3","4","5","6","7","8","9","10"], "bench": ["11","12","13","14"] } },
+  "matchConfig": { "periodDurationsSec": { "firstHalf": 600, "secondHalf": 600 } },
+  "events": []
+}

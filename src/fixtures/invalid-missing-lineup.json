@@ -1,0 +1,5 @@
+{
+  "meta": { "matchId": "invalid-001" },
+  "matchConfig": { "periodDurationsSec": { "firstHalf": 600, "secondHalf": 600 } },
+  "events": []
+}
