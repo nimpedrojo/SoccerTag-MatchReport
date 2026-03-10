@@ -28,8 +28,10 @@ function renderHeat(heatmap: ZoneHeatmapCell[], team: TeamSide, points: PitchPoi
   return heatmap.map(cell => {
     const coord = ZONE_COORDINATES[cell.zone];
     if (!coord) return null;
-    const x = (coord.x / 100) * width;
-    const y = (1 - coord.y / 100) * height;
+    const mirroredX = team === "opponent" ? 100 - coord.x : coord.x;
+    const mirroredY = team === "opponent" ? 100 - coord.y : coord.y;
+    const x = (mirroredX / 100) * width;
+    const y = (1 - mirroredY / 100) * height;
     const value = team === "own" ? cell.ownCount : cell.opponentCount;
     if (value === 0) return null;
     const radius = 10 + (value / max) * 18;
